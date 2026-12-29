@@ -17,7 +17,7 @@ A simple Snake game made with Python's built-in turtle module.
 3. Run: python snake.py
 
 ## Features
-- Keyboard controls a,w,s,d
+- Keyboard controls a,w,s,d.
 - Food that appears at random grid positions
 - Snake segments added when food is eaten
 
